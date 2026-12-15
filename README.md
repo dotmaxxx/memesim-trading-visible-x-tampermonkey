@@ -9,7 +9,15 @@ Adds individual **X buttons** to indicator rows, allowing indicators to be remov
 - Individual X buttons for indicator rows.
 - Integrated directly into the existing website interface.
 - Lightweight styling.
+- Uses the website's native indicator removal functionality.
 - Simple and minimal implementation.
+
+## Before & After
+
+| Before | After |
+|:---:|:---:|
+| ![Before](screenshots/before.png) | ![After](screenshots/after.png) |
+| Original indicator interface | Individual removal buttons |
 
 ## Installation
 
